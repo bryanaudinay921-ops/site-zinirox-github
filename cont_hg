@@ -1,0 +1,35 @@
+// Les lignes qui commencent par // sont ignorées.
+// Mets tes nouveautés en haut.
+
+// ---------- TES LIENS ----------
+/-discord-
+/-youtube-
+
+// ---------- TA DESCRIPTION (page Accueil) ----------
+/-presentation-
+Écris ici ta description : qui tu es, ce que tu fais et ce qu'on trouve sur ce site.
+
+// ---------- PAGE INFOS ----------
+/-message- Nouvelle mise à jour
+/-tag- Mise à jour
+/-date- 14/12/2026
+Exemple d'annonce mise en avant grâce au mot tag.
+
+/-message- Bienvenue sur ZNRX
+/-date- 14/12/2026
+Exemple de message normal.
+
+// ---------- PAGE SCRIPTS ----------
+/-titre- Exemple de script
+/-image-
+/-description- Explique ici ce que fait ton script.
+/-script-
+-- Exemple seulement
+print("Bonjour depuis ZNRX")
+/-fin-
+
+/-titre- Deuxième exemple
+/-description- Une autre fiche pour voir le rendu.
+/-script-
+print("ZNRX")
+/-fin-
