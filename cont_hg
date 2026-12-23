@@ -7,7 +7,13 @@
 
 // ---------- TA DESCRIPTION (page Accueil) ----------
 /-presentation-
-Écris ici ta description : qui tu es, ce que tu fais et ce qu'on trouve sur ce site.
+I'm a solo creator, and I publish updates every day. I'm not online around the clock, but I'm active and I always come back with something new.
+
+My scripts are built to a professional standard. I take responsibility for what I publish, I keep the quality high, and I do my best to find the most sensitive weaknesses before anyone else does. I adapt everything so it works well for as many people as possible.
+
+Everything I update is posted in the Info tab: news about my Discord server, my YouTube channel (including videos with detailed explanations of my scripts), the apps I create, and announcements about projects I plan to launch. Whenever something breaks or changes, I'll alert you there.
+
+If you like the site, please rate it and share the link with your friends. The more people share it, the better known ZNRXHB becomes, so anyone who types the name can find the official site.
 
 // ---------- PAGE INFOS ----------
 
@@ -25,16 +31,3 @@ Exemple d'annonce mise en avant grâce au mot tag.
 Exemple de message normal.
 
 // ---------- PAGE SCRIPTS ----------
-/-titre- Exemple de script
-/-image-
-/-description- Explique ici ce que fait ton script.
-/-script-
--- Exemple seulement
-print("Bonjour depuis ZNRX")
-/-fin-
-
-/-titre- Deuxième exemple
-/-description- Une autre fiche pour voir le rendu.
-/-script-
-print("ZNRX")
-/-fin-
