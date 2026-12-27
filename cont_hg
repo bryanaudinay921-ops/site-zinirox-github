@@ -17,9 +17,56 @@ If you like the site, please rate it and share the link with your friends. The m
 
 // ---------- PAGE INFOS ----------
 
-/-message- .
+/-message- Important Announcement
 /-tag- Update
-/-date- 14/12/2026
-.
+/-date- 27/12/2026
+I would like to inform everyone that I have decided to take a more structured and professional approach moving forward.
+
+From now on, everything I work on will follow a strict professional standard. This includes icons, images, scripts, and all other aspects of my projects.
+
+I intend to review and update everything, including scripts that were incorrectly configured, incomplete, or not functioning properly. I will work on correcting them, restoring their functionality, and rewriting them whenever necessary.
+
+Please rest assured that I will do my best to improve everything to the highest standard possible.
+
+You will also be able to visit the website to view all publicly available scripts and check which ones are fully functional.
+
+Thank you for your understanding and support.
 
 // ---------- PAGE SCRIPTS ----------
+
+/-titre- ZNRXHB A10
+/-image- https://media.discordapp.net/attachments/1581440906844709046/1581440907226517545/image.png?ex=6b31941e&is=6b30429e&hm=5fd6f5774f92e067f62c8fc5a249f38618f2e2017805d2164fedcc5c94b4f406&format=webp&quality=lossless
+/-description- Description:
+
+This script is designed to be compatible with all executors and is available in two versions: Standard and Premium, allowing users to choose the option that best suits their needs.
+
+Standard Version:
+
+Auto-Farming functionality.
+
+Survival features.
+
+Weapon teleportation, allowing available weapons to be brought directly to your location.
+
+A selection of useful features, with some advanced options excluded.
+
+Premium Version:
+
+Includes all the features available in the Standard version.
+
+Advanced Auto-Farming functionality.
+
+Building system.
+
+Complete survival system.
+
+Weapon spawning functionality, allowing all available weapons to be spawned.
+
+Access to additional advanced features and tools.
+
+The Standard version provides a solid range of useful features, while the Premium version offers a more complete experience with additional functionality.
+
+Compatibility: This script is specifically designed for Fev.
+/-script-
+loadstring(game:HttpGet('https://znrhb.netlify.app/'))()
+/-fin-
