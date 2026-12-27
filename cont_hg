@@ -17,9 +17,23 @@ If you like the site, please rate it and share the link with your friends. The m
 
 // ---------- PAGE INFOS ----------
 
+/-message- Major Platform-Wide Update Announcement
+/-tag- new message
+/-date- 「09:54」「27/12/2026」
+I would like to announce that a major update and complete restructuring will take place today.
+
+This update will cover all aspects of the platform, including scripts, graphical interfaces, styles, integrations, and notification systems. My goal is to ensure that everything is properly organized, connected, and fully functional.
+
+If you would like to follow the development process live, feel free to join my Discord server and visit the General channel. I will be sharing my screen so you can see the progress and changes in real time.
+
+You can also visit the Scripts section of the website to explore all currently available releases, including both Standard and Premium versions. Please note that these versions offer different features and functionalities.
+
+Each published script also includes a detailed description explaining its features, compatibility, and whether it is intended for the Standard or Premium version.
+
+Thank you for your continued support. More updates are coming soon!
+
 /-message- Important Announcement
-/-tag- Update
-/-date- 27/12/2026
+/-date- 「23:47」「27/12/2026」
 I would like to inform everyone that I have decided to take a more structured and professional approach moving forward.
 
 From now on, everything I work on will follow a strict professional standard. This includes icons, images, scripts, and all other aspects of my projects.
@@ -68,5 +82,5 @@ The Standard version provides a solid range of useful features, while the Premiu
 
 Compatibility: This script is specifically designed for Fev.
 /-script-
-loadstring(game:HttpGet('https://znrhb.netlify.app/'))()
+loadstring(game:HttpGet('https://znrhb.netlify.app'))()
 /-fin-
